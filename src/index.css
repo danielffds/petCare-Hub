@@ -1,0 +1,137 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&family=Fredoka:wght@300..700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 35 30% 97%;
+    --foreground: 25 30% 12%;
+
+    --card: 35 25% 95%;
+    --card-foreground: 25 30% 12%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 25 30% 12%;
+
+    --primary: 36 90% 50%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 150 30% 40%;
+    --secondary-foreground: 0 0% 100%;
+
+    --muted: 35 15% 90%;
+    --muted-foreground: 25 10% 45%;
+
+    --accent: 15 85% 55%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 30 15% 85%;
+    --input: 30 15% 85%;
+    --ring: 36 90% 50%;
+
+    --radius: 0.75rem;
+
+    --sidebar-background: 25 30% 12%;
+    --sidebar-foreground: 35 20% 90%;
+    --sidebar-primary: 36 90% 50%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 25 25% 18%;
+    --sidebar-accent-foreground: 35 20% 90%;
+    --sidebar-border: 25 20% 20%;
+    --sidebar-ring: 36 90% 50%;
+
+    --warm: 35 80% 92%;
+    --warm-foreground: 25 40% 30%;
+    --success: 150 50% 45%;
+    --success-foreground: 0 0% 100%;
+    --info: 210 70% 55%;
+    --info-foreground: 0 0% 100%;
+    --warning: 45 95% 50%;
+    --warning-foreground: 25 30% 12%;
+
+    --font-heading: 'Fredoka', sans-serif;
+    --font-body: 'Plus Jakarta Sans', sans-serif;
+
+    --gradient-hero: linear-gradient(135deg, hsl(36 90% 50% / 0.9), hsl(15 85% 55% / 0.8));
+    --gradient-warm: linear-gradient(135deg, hsl(35 80% 92%), hsl(30 60% 88%));
+    --gradient-card: linear-gradient(145deg, hsl(0 0% 100%), hsl(35 25% 95%));
+    --shadow-soft: 0 4px 20px -4px hsl(25 30% 12% / 0.08);
+    --shadow-warm: 0 8px 30px -8px hsl(36 90% 50% / 0.2);
+    --shadow-lifted: 0 20px 60px -15px hsl(25 30% 12% / 0.15);
+  }
+
+  .dark {
+    --background: 25 25% 8%;
+    --foreground: 35 20% 92%;
+    --card: 25 20% 12%;
+    --card-foreground: 35 20% 92%;
+    --popover: 25 20% 12%;
+    --popover-foreground: 35 20% 92%;
+    --primary: 36 90% 50%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 150 30% 40%;
+    --secondary-foreground: 0 0% 100%;
+    --muted: 25 15% 18%;
+    --muted-foreground: 35 10% 55%;
+    --accent: 15 85% 55%;
+    --accent-foreground: 0 0% 100%;
+    --destructive: 0 62% 30%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 25 15% 20%;
+    --input: 25 15% 20%;
+    --ring: 36 90% 50%;
+    --sidebar-background: 25 30% 6%;
+    --sidebar-foreground: 35 20% 90%;
+    --sidebar-primary: 36 90% 50%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 25 25% 12%;
+    --sidebar-accent-foreground: 35 20% 90%;
+    --sidebar-border: 25 20% 14%;
+    --sidebar-ring: 36 90% 50%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+    font-family: var(--font-body);
+  }
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-heading);
+  }
+}
+
+@layer utilities {
+  .text-gradient-hero {
+    background: var(--gradient-hero);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+  .bg-gradient-hero {
+    background: var(--gradient-hero);
+  }
+  .bg-gradient-warm {
+    background: var(--gradient-warm);
+  }
+  .bg-gradient-card {
+    background: var(--gradient-card);
+  }
+  .shadow-soft {
+    box-shadow: var(--shadow-soft);
+  }
+  .shadow-warm {
+    box-shadow: var(--shadow-warm);
+  }
+  .shadow-lifted {
+    box-shadow: var(--shadow-lifted);
+  }
+}
